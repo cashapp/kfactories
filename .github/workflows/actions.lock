@@ -11,6 +11,9 @@ workflows:
         - 'actions/checkout@v2.3.4'
         - 'actions/setup-java@v2.5.2'
         - 'gradle/wrapper-validation-action@v1.0.4'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.3.4'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.3.4':
         ref: 'v2.3.4'
@@ -22,6 +25,11 @@ dependencies:
         commit: 'sha1-215b7e5f829ab9cac114c149667e57dc1b70b4bc'
         owner_id: 44036562
         repo_id: 196057608
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'gradle/wrapper-validation-action@v1.0.4':
         ref: 'v1.0.4'
         commit: 'sha1-e6e38bacfdf1a337459f332974bb2327a31aaf4b'
